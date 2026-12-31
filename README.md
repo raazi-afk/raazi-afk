@@ -12,7 +12,7 @@ I'm an associate software engineer at Cloud Solutions International and a comput
 
 TypeScript · Eclipse Theia · Electron · React · AWS CDK (serverless)
 
-The code is private, so I made a [public tour with recordings and the architecture](https://github.com/raazi-afk/seymour). Or visit [seymourtutor.com](https://seymourtutor.com).
+The code is private, so I made a [public tour with recordings and how it all works](https://github.com/raazi-afk/seymour). Or visit [seymourtutor.com](https://seymourtutor.com).
 
 ## Selected work
 

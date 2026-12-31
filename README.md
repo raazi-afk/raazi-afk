@@ -6,7 +6,7 @@ I'm an associate software engineer at Cloud Solutions International and a comput
 
 ## Now building: Seymour
 
-**An AI programming tutor that teaches instead of doing the work for you.** You type every line yourself while Gloop, the tutor, explains each step, asks why, and hides bugs for you to find.
+**An AI programming tutor that teaches instead of doing the work for you.** You type every line yourself while Gloop, the tutor, explains each step, asks why, and hides bugs for you to find. We're working on adding other subjects as well.
 
 <a href="https://github.com/raazi-afk/seymour"><img src="assets/seymour-demo.gif" alt="Recording of the Seymour app: typing over a faded line of Java while the tutor explains it" width="100%"></a>
 
